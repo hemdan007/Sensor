@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace Sensor_Overvågning
 {
+    //trin 1
     public class Sensor
     {
         public string Name { get; set; }
