@@ -43,15 +43,7 @@
                 Thread.Sleep(300);
             }
 
-
-
-
-
-
-
-
-
-            Console.ReadLine();
+              Console.ReadLine();
         }
     }
 }
